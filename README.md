@@ -37,13 +37,13 @@ Backend engineer building distributed server-side systems in Java and Kotlin. Mo
 
 My English lesson notes grew into a trainer for Windows and Android. Watch a word list become a deck and the app adapt to a phone, foldable, and tablet. The interface is available in English, Russian, and Belarusian.
 
-![Notes Trainer in action: your words, flashcards and adaptive layouts](assets/notes-trainer/product-en.gif)
+![Notes Trainer in action: your words, flashcards and adaptive layouts](assets/notes-trainer/product-en.webp)
 
 **Windows** · Python, pywebview, WebView2. **Android** · Flutter, Dart. Shared test examples keep the learning logic aligned across both clients.
 
 #### Architecture and roadmap
 
-![The learning core grows into planned Kotlin services, family access, classrooms and new subjects](assets/notes-trainer/architecture-en.gif)
+![The learning core grows into planned Kotlin services, family access, classrooms and new subjects](assets/notes-trainer/architecture-en.webp)
 
 The learning core runs on the device today. The roadmap adds Kotlin/Spring services for accounts, access and progress sync, followed by family controls, classes and more subjects. Solid connections are live. Dashed connections are planned.
 
